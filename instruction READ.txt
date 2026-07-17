@@ -1,0 +1,9 @@
+1. OPEN CMD
+
+2. cd: (your critical insfrastructure directory) 
+
+3. do d: if you placed it on local D drive
+
+4. npm start
+
+5. you are now connected return to arras.io
